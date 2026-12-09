@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:16:34.146Z",
+  "updatedAt": "2026-12-09T00:04:03.968Z",
   "source": "https://api.robinhood.com/rhj/assets",
   "pools": [
     {
@@ -315,6 +315,13 @@
       "currency1": "0xF6589F11Bc40b669e584073F428B05562F568733",
       "fee": 500,
       "tickSpacing": 10,
+      "hooks": "0x0000000000000000000000000000000000000000"
+    },
+    {
+      "currency0": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "currency1": "0x84CAb63bc87912E71ad199ff14A0bA45de68FeF8",
+      "fee": 3000,
+      "tickSpacing": 60,
       "hooks": "0x0000000000000000000000000000000000000000"
     },
     {
